@@ -1,4 +1,6 @@
-Greetings! 
+Greetings and welcome to the world of Docker! 
+
+This solution might help you in your development efforts and, hopefully will save some time.
 
 Docker Tool is a state-of-art PowerShell based solution that is able to:
 
