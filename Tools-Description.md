@@ -1,20 +1,20 @@
 **Reverse-enginer dockerfile from the image**
-* "createDockerFilehistory.ps1" - using history
-* "createDockerFilejson.ps1" - using underlying JSON
+* _"createDockerFilehistory.ps1"_ - using history
+* _"createDockerFilejson.ps1"_ - using underlying JSON
 
 **Create Docker-Compose**
-* "docker-compose.ps1" - creates docker-compose out of docker files inside Release subfolder
+* _"docker-compose.ps1"_ - creates docker-compose out of docker files inside Release subfolder
 
 **Combilne Dockerfiles**
-* "Doubleprofile.ps1" - able to merge two dockerfiles and apply parameter set
-* "Doubleprofile.cmd" - command line example
+* _"Doubleprofile.ps1"_ - able to merge two dockerfiles and apply parameter set
+* _"Doubleprofile.cmd"_ - command line example
 
 **Parametrize Dockerfiles**
-* "ParamProfile.ps1" - apply parameter set to dockerfile
-* "Profiles.cmd" - command line example
+* _"ParamProfile.ps1"_ - apply parameter set to dockerfile
+* _"Profiles.cmd"_ - command line example
 
 **Add PowerShell engine**
-* "powershell.ps1" - able to add PowerShell command interpreter to many Linux containers, including Debian-based NGINX
+* _"powershell.ps1"_ - able to add PowerShell command interpreter to many Linux containers, including Debian-based NGINX
 
 
 
