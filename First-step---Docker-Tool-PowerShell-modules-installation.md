@@ -1,1 +1,0 @@
-Use PowerShell script to install modules - just run Install-DockerTool-Modules.ps1 script over Windows 10.
